@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoadDash – Privacy Policy – ZenStone LLC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f3d2e;
+            --primary-light: #1a5540;
+            --secondary: #d4a574;
+            --accent: #2d6149;
+            --text-dark: #1a1a1a;
+            --text-medium: #4a4a4a;
+            --text-light: #6b6b6b;
+            --bg-cream: #fdfbf7;
+            --bg-light: #f8f6f1;
+            --white: #ffffff;
+            --gold: #c9a55c;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.7;
+            background: var(--bg-cream);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        header {
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(212,165,116,0.15);
+        }
+
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--secondary), transparent);
+            opacity: 0.3;
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .logo span { color: var(--secondary); }
+
+        nav a.back-link {
+            text-decoration: none;
+            color: var(--text-medium);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        nav a.back-link:hover { color: var(--primary); }
+
+        .hero-small {
+            background: linear-gradient(135deg, #f8f6f1 0%, #fdfbf7 100%);
+            padding: 6rem 5% 4rem;
+            position: relative;
+        }
+
+        .hero-small h1 {
+            font-size: 3.5rem;
+            color: var(--primary);
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .hero-small p {
+            max-width: 1400px;
+            margin: 1rem auto 0;
+            color: var(--text-light);
+            font-size: 1rem;
+        }
+
+        .content {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 4rem 5% 6rem;
+        }
+
+        .content h2 {
+            font-size: 1.9rem;
+            color: var(--primary);
+            margin: 3rem 0 1rem;
+            display: block;
+        }
+
+        .content h2::after { display: none; }
+
+        .content h2:first-child { margin-top: 0; }
+
+        .content p {
+            color: var(--text-medium);
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            line-height: 1.85;
+        }
+
+        .content ul {
+            margin: 0.5rem 0 1.2rem 1.5rem;
+            color: var(--text-medium);
+        }
+
+        .content ul li {
+            margin-bottom: 0.5rem;
+            line-height: 1.7;
+        }
+
+        .info-box {
+            background: linear-gradient(135deg, var(--white) 0%, var(--bg-light) 100%);
+            border-left: 4px solid var(--secondary);
+            border-radius: 12px;
+            padding: 1.5rem 2rem;
+            margin: 1.5rem 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+        }
+
+        .info-box p { margin-bottom: 0; }
+
+        .divider {
+            border: none;
+            border-top: 1px solid rgba(212,165,116,0.2);
+            margin: 2.5rem 0;
+        }
+
+        footer {
+            background: linear-gradient(135deg, var(--primary) 0%, #0a2f23 100%);
+            color: var(--white);
+            padding: 3.5rem 5%;
+            text-align: center;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--secondary), transparent);
+        }
+
+        footer p {
+            opacity: 0.85;
+            font-weight: 300;
+            letter-spacing: 0.3px;
+        }
+
+        @media (max-width: 640px) {
+            .hero-small h1 { font-size: 2.2rem; }
+            .content { padding: 3rem 5% 5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="/" class="logo">Zen<span>Stone</span></a>
+            <a href="/" class="back-link">← Back to Home</a>
+        </nav>
+    </header>
+
+    <div class="hero-small">
+        <h1>RoadDash – Privacy Policy</h1>
+        <p>Last updated: December 29, 2026</p>
+    </div>
+
+    <div class="content">
+        <div class="info-box">
+            <p>This Privacy Policy applies to the Android app <strong>RoadDash</strong> by <strong>ZenStone LLC</strong>. Deutsche Fassung weiter unten.</p>
+        </div>
+
+        <h2>1. Summary</h2>
+        <p>RoadDash is a free navigation app without ads. There is <strong>no account and no RoadDash server</strong>. We do not collect, store or sell personal data, and we use no analytics, advertising or tracking SDKs. Your settings, recent destinations and preferences are stored only on your device.</p>
+
+        <h2>2. Location</h2>
+        <p>The app uses your device location (GPS) to show your position, navigate, show speed limits, speed cameras, traffic and nearby places. Location is used only while the app is open and is never sent to us. Parts of it are sent to the map and route services listed below, only as far as needed for the feature you use.</p>
+
+        <h2>3. Services that receive data</h2>
+        <ul>
+            <li><strong>Map tiles</strong> (OpenFreeMap, Mapzen terrain tiles on Amazon S3): the visible map area.</li>
+            <li><strong>Search</strong> (Photon by Komoot; Android geocoder, usually Google): your search text and approximate location to rank results.</li>
+            <li><strong>Routing</strong> (FOSSGIS e.V.: Valhalla and OSRM servers of OpenStreetMap Germany): start, stops and destination.</li>
+            <li><strong>Speed limits, road names, speed cameras, places</strong> (Overpass servers of the OpenStreetMap community; Photon): your current position or the visible map area.</li>
+            <li><strong>Traffic</strong>: motorway numbers of your route to the German Autobahn API (Autobahn GmbH des Bundes); in Finland the nationwide traffic messages from Fintraffic Digitraffic; and, if enabled, the area around your position to TomTom Traffic.</li>
+            <li><strong>Fuel prices</strong> (only when you open the fuel list): the area of the listed stations to E-Control (Austria), data.economie.gouv.fr (France) and Tankerkönig (Germany).</li>
+        </ul>
+        <p>These services receive your IP address as part of any internet request. They process data under their own privacy policies; we have no access to it.</p>
+
+        <h2>4. Optional permissions</h2>
+        <ul>
+            <li><strong>Notification access</strong> (optional): to show the song currently playing and directions from Google Maps or Waze. This information is only displayed and never stored or sent.</li>
+            <li><strong>Music</strong>: controls for your music apps run on your device. If you choose “Link YouTube Music”, you sign in with Google and the app reads your playlists (read-only); the access token stays on your device and can be revoked at any time in your Google account.</li>
+            <li><strong>Display over other apps</strong> (optional): so the app can bring itself back to the front after you open a speed-camera app (e.g. Blitzer.de) from it.</li>
+            <li><strong>Bluetooth / audio</strong>: only to play navigation voice and control media.</li>
+        </ul>
+
+        <h2>5. Children</h2>
+        <p>The app is not directed at children under 13 and does not knowingly collect data from them.</p>
+
+        <h2>6. Your rights</h2>
+        <p>Because we do not store personal data, there is nothing for us to access, correct or delete. You can delete all app data at any time by uninstalling the app or clearing its storage. For questions contact us below.</p>
+
+        <h2>7. Changes</h2>
+        <p>We may update this policy; changes will be posted on this page with a new date.</p>
+
+        <hr class="divider">
+        <h2 id="de">Datenschutzerklärung (Deutsch)</h2>
+
+        <p><strong>Kurz:</strong> RoadDash ist eine kostenlose Navi-App ohne Werbung. Es gibt <strong>kein Konto und keinen RoadDash-Server</strong>. Wir erheben, speichern und verkaufen keine personenbezogenen Daten und nutzen keine Analyse-, Werbe- oder Tracking-Dienste. Einstellungen und letzte Ziele bleiben auf dem Gerät.</p>
+        <p><strong>Standort:</strong> Die App nutzt den Standort für Karte, Navigation, Tempolimit, Blitzer, Stau und Orte in der Nähe – nur solange sie geöffnet ist. Er wird nie an uns geschickt; Teile davon gehen nur so weit nötig an die folgenden Dienste.</p>
+        <p><strong>Dienste, die Daten erhalten:</strong> Kartenausschnitte (OpenFreeMap, Mapzen-Höhendaten auf Amazon S3); Suche (Photon/Komoot, Android-Suche, meist Google) mit Suchtext und ungefährem Standort; Route (FOSSGIS e.V.: Valhalla und OSRM) mit Start, Zwischenstopps und Ziel; Tempolimit, Straßennamen, Blitzer und Orte (Overpass-Server der OpenStreetMap-Gemeinschaft, Photon) mit aktueller Position bzw. Kartenausschnitt; Stau: Autobahn-Nummern der Route an die Autobahn GmbH des Bundes, in Finnland landesweite Meldungen von Fintraffic Digitraffic, falls aktiv die Umgebung an TomTom Traffic; Spritpreise (nur beim Öffnen der Tankstellen-Liste) an E-Control (Österreich), data.economie.gouv.fr (Frankreich) und Tankerkönig (Deutschland). Dabei wird technisch bedingt die IP-Adresse übertragen. Die Dienste verarbeiten die Daten nach ihren eigenen Datenschutzbestimmungen.</p>
+        <p><strong>Freiwillige Berechtigungen:</strong> Benachrichtigungs-Zugriff für Musik-Infos und Hinweise von Google Maps/Waze (nur angezeigt, nie gespeichert oder verschickt); „YouTube Music verknüpfen“ mit Google-Anmeldung, nur Lesezugriff auf Playlists, Zugang bleibt auf dem Gerät und ist im Google-Konto widerrufbar; Über anderen Apps anzeigen, damit RoadDash nach dem Start einer Blitzer-App (z. B. Blitzer.de) wieder nach vorn kommt; Bluetooth/Audio für Ansagen und Musiksteuerung.</p>
+        <p><strong>Kinder, Rechte, Änderungen:</strong> Die App richtet sich nicht an Kinder unter 13. Da wir keine personenbezogenen Daten speichern, gibt es bei uns nichts einzusehen oder zu löschen; alle App-Daten entfernst du durch Deinstallieren. Änderungen dieser Erklärung stehen hier mit neuem Datum.</p>
+
+        <hr class="divider">
+        <h2>Contact / Kontakt</h2>
+        <div class="info-box">
+            <p><strong>ZenStone LLC</strong><br>
+            30 N Gould St, Ste R, Sheridan, WY 82801, USA<br>
+            Email: <a href="mailto:privacy@zenstonellc.com" style="color:var(--secondary);">privacy@zenstonellc.com</a></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 ZenStone LLC · Sheridan, WY, USA</p>
+        <p style="margin-top:0.75rem;font-size:0.9rem;opacity:0.6;">
+            <a href="/" style="color:var(--secondary);text-decoration:none;">← Back to Home</a>
+        </p>
+    </footer>
+
+</body>
+</html>

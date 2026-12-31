@@ -22,6 +22,8 @@
  *   calmstoic-support.html  ->  zenstonellc.com/calmstoic-support
  *   knowus-support.html     ->  zenstonellc.com/knowus-support
  *   bmxsesh-support.html    ->  zenstonellc.com/bmxsesh-support
+ *   roaddash-support.html   ->  zenstonellc.com/roaddash-support
+ *   roaddash-obd-support.html -> zenstonellc.com/roaddash-obd-support
  *   support.html            ->  zenstonellc.com/support   (Uebersicht, verlinkt die drei)
  */
 
@@ -31,6 +33,7 @@ const path = require('path');
 const MAIL_SUPPORT = 'hello.zenstone@gmail.com';
 const MAIL_PRIVACY = 'privacy@zenstonellc.com';
 const STAND = 'August 4, 2026';
+const STAND_ROADDASH = 'December 31, 2026'; // RoadDash-Seiten und Uebersicht
 
 // --- Aussehen ----------------------------------------------------------------------------
 // Bewusst dieselbe Formsprache wie privacy.html und die Startseite. Wer von der App auf
@@ -141,10 +144,10 @@ const kaeufeAbschnitt = (app) => `
         <p>Send us the receipt from Apple or Google and tell us which package — we will sort
         it out.</p>`;
 
-const datenAbschnitt = (kurz) => `
+const datenAbschnitt = (kurz, datenschutz = '/privacy') => `
         <h2 id="your-data">Your data</h2>
         <p>${kurz}</p>
-        <p>The full details are in our <a href="/privacy">Privacy Policy</a>. To request
+        <p>The full details are in our <a href="${datenschutz}">Privacy Policy</a>. To request
         deletion of any data, or to ask a question about privacy, write to
         <a href="mailto:${MAIL_PRIVACY}">${MAIL_PRIVACY}</a>.</p>`;
 
@@ -330,6 +333,136 @@ const APPS = [
         <h3>My progress is gone</h3>
         <p>Progress lives on your device only. Deleting the app deletes it. A purchased unlock
         is never lost — use <em>Restore purchases</em>.</p>`
+  },
+  {
+    datei: 'roaddash-support.html',
+    name: 'RoadDash',
+    voll: 'RoadDash: Navigation &amp; Traffic',
+    kurzName: 'RoadDash',
+    stand: STAND_ROADDASH,
+    datenschutz: '/roaddash-privacy',
+    einleitung: `RoadDash is a free navigation app with voice guidance, speed limits, fixed speed
+        camera alerts, live traffic and fuel prices. It has no account and no ads.`,
+    datenKurz: `RoadDash has no account. To show the map, find places and calculate routes, the
+        app sends the map area, search terms and route points to map and traffic services —
+        never your name or contacts. Anonymous usage statistics are optional and can be turned
+        off in the app's settings.`,
+    kaeufe: `
+        <h2 id="purchases">Price</h2>
+        <p>RoadDash is free. There are no in-app purchases and no subscriptions.</p>`,
+    faq: `
+        <h3>The map does not show my position</h3>
+        <p>RoadDash needs access to your location. On iPhone, open Settings → Privacy &amp;
+        Security → Location Services → RoadDash and choose <em>While Using the App</em> with
+        <em>Precise Location</em> switched on. On Android, open Settings → Apps → RoadDash →
+        Permissions → Location. In garages and tunnels the position can be missing or
+        inaccurate until you are back outside.</p>
+
+        <h3>I cannot hear the voice guidance</h3>
+        <p>Check in the app's settings that voice guidance is set to <em>Voice</em> and not to
+        tone only or off, and turn up the media volume while an instruction is being spoken. If your phone is
+        connected to the car by Bluetooth, the voice plays through the car, so check the
+        volume there as well.</p>
+
+        <h3>Does RoadDash work without an internet connection?</h3>
+        <p>No. Maps, search, routes, traffic and fuel prices are loaded from the internet. A
+        short gap in coverage is usually not a problem once a route has been loaded.</p>
+
+        <h3>Which speed cameras are shown?</h3>
+        <p>Fixed speed cameras recorded in OpenStreetMap. Mobile speed cameras are not
+        included, and a camera can be missing or out of date. In some countries, for example
+        Germany, France and Switzerland, drivers are not allowed to use speed camera alerts.
+        Please follow the law where you drive. You can switch the alerts off in the
+        app's settings.</p>
+
+        <h3>The speed limit shown is wrong</h3>
+        <p>Speed limits come from OpenStreetMap and can be missing or out of date, for example
+        at roadworks or shortly after a junction. The signs on the road always apply.</p>
+
+        <h3>Where do fuel prices work?</h3>
+        <p>Fuel prices are available only in some countries and depend on the fuel type, which
+        you can choose in the app. Elsewhere, RoadDash still shows fuel stations, but without prices.</p>
+
+        <h3>How do I switch between kilometres and miles?</h3>
+        <p>RoadDash picks the unit for the country you are in. You can also set it yourself in the
+        app's settings.</p>
+
+        <h3>Please drive safely</h3>
+        <p>Set your destination before you drive off and do not use the phone in your hand
+        while driving. Road signs, traffic rules and the actual situation on the road always
+        take priority over the app.</p>`
+  },
+  {
+    datei: 'roaddash-obd-support.html',
+    name: 'RoadDash OBD',
+    voll: 'RoadDash OBD: Car Diagnostics',
+    kurzName: 'RoadDash OBD',
+    stand: STAND_ROADDASH,
+    datenschutz: '/roaddash-obd-privacy',
+    einleitung: `RoadDash OBD reads and clears fault codes and shows live engine values, using an
+        OBD2 adapter plugged into your car.`,
+    datenKurz: `Fault codes, your VIN, vehicle data and the history of your checks stay on your
+        phone. A report leaves the phone only if you share it yourself. Anonymous usage
+        statistics are optional and can be turned off in the app.`,
+    kaeufe: `
+        <h2 id="purchases">Purchase</h2>
+        <h3>Is there a subscription?</h3>
+        <p>No. You pay once when you download the app. There are no in-app purchases and no
+        subscriptions.</p>
+
+        <h3>I have a new phone. Do I have to pay again?</h3>
+        <p>No, as long as you stay with the same store. Sign in with the Apple ID or Google
+        account you bought the app with and download it again. A purchase cannot be moved
+        between the App Store and Google Play.</p>
+
+        <h3>How do I get a refund?</h3>
+        <p>Refunds are handled entirely by the store. On Apple, use
+        <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>;
+        on Android, use the Play Store order history. If something does not work, write to us
+        first — we would rather fix it.</p>`,
+    faq: `
+        <h3>Which adapter do I need?</h3>
+        <p>An ELM327-compatible OBD2 adapter. On <strong>iPhone</strong> it must use Bluetooth
+        LE (also called Bluetooth 4.0 or BLE) or Wi-Fi, because classic Bluetooth adapters
+        cannot be used with iPhone. On <strong>Android</strong>, classic Bluetooth works too;
+        pair the adapter once in the Android Bluetooth settings first.
+        Very cheap adapters sold as “v2.1” often miss control units or lose the
+        connection.</p>
+
+        <h3>My adapter is not found</h3>
+        <ul>
+          <li>Plug the adapter in firmly and switch the ignition on.</li>
+          <li>Allow Bluetooth for RoadDash OBD in your phone's settings.</li>
+          <li>On iPhone, connect inside the app under <em>Adapter</em>, not in the iPhone's
+          Bluetooth settings.</li>
+          <li>Close other OBD apps. Most adapters accept only one connection at a time.</li>
+          <li>For a Wi-Fi adapter, first join its Wi-Fi network in your phone's settings. Most
+          use the address 192.168.0.10 and port 35000.</li>
+        </ul>
+
+        <h3>Can I try the app without an adapter?</h3>
+        <p>Yes, both versions have a demo mode with simulated values. On iPhone, open
+        <em>Adapter</em>, tap <em>Connect demo car</em>, then go to <em>Check</em> and tap
+        <em>Check car</em>.</p>
+
+        <h3>Why do I see only engine fault codes?</h3>
+        <p>What can be read depends on the car and the adapter. Cars built before about 2008
+        often show engine codes only. The adapter test in the app tells you what your adapter
+        can do with your car.</p>
+
+        <h3>A fault code came back after I cleared it</h3>
+        <p>Then the cause is still there. Clearing only removes the stored entry, it does not
+        repair anything. It also resets the readiness tests, so an emissions inspection may
+        fail until you have driven for a while. Clear codes only after the repair, with the
+        engine off and the ignition on.</p>
+
+        <h3>Can the app change settings in my car?</h3>
+        <p>No. RoadDash OBD reads fault codes and values and can clear fault codes. It does not
+        code, program or change settings.</p>
+
+        <h3>Does it replace a workshop?</h3>
+        <p>No. A fault code is a clue, not a finished diagnosis. If a warning light is on or
+        the car behaves strangely, have it checked by a workshop.</p>`
   }
 ];
 
@@ -625,7 +758,7 @@ for (const app of APPS) {
     `\n        <hr class="divider">\n`,
     app.kaeufe || kaeufeAbschnitt(app.kurzName),
     `\n        <hr class="divider">\n`,
-    datenAbschnitt(app.datenKurz),
+    datenAbschnitt(app.datenKurz, app.datenschutz),
     `\n        <hr class="divider">\n`,
     kontaktAbschnitt
   ].join('\n');
@@ -633,7 +766,7 @@ for (const app of APPS) {
   fs.writeFileSync(path.join(ziel, app.datei), seite({
     titel: `${app.name} Support – ZenStone LLC`,
     ueberschrift: `${app.voll} — Support`,
-    unterzeile: `Help and contact · Last updated: ${STAND}`,
+    unterzeile: `Help and contact · Last updated: ${app.stand || STAND}`,
     inhalt
   }));
   gebaut.push(app.datei);
@@ -666,7 +799,7 @@ const hubInhalt = [
 fs.writeFileSync(path.join(ziel, 'support.html'), seite({
   titel: 'Support – ZenStone LLC',
   ueberschrift: 'Support',
-  unterzeile: `Help and contact for ZenStone LLC apps · Last updated: ${STAND}`,
+  unterzeile: `Help and contact for ZenStone LLC apps · Last updated: ${STAND_ROADDASH}`,
   inhalt: hubInhalt
 }));
 gebaut.push('support.html');
